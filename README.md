@@ -1,10 +1,9 @@
 ---
-title: EdenV
-emoji: 🦀
-colorFrom: green
-colorTo: green
+title: Eden VLun
+emoji: 🌙
+colorFrom: purple
+colorTo: blue
 sdk: docker
+app_port: 7860
 pinned: false
 ---
-
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
