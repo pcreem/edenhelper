@@ -1,6 +1,15 @@
 import { Metadata } from 'next'
-import TaiwanMap from '@/components/TaiwanMap'
+import dynamic from 'next/dynamic'
 import CountyStats from '@/components/CountyStats'
+
+const TaiwanMap = dynamic(() => import('@/components/TaiwanMap'), {
+  ssr: false,
+  loading: () => (
+    <div className="h-full flex items-center justify-center bg-gray-100">
+      <p className="text-gray-500">載入地圖中...</p>
+    </div>
+  ),
+})
 
 export const metadata: Metadata = {
   title: 'Interactive Stories Map - Eden Foundation',
